@@ -1,3 +1,8 @@
+/*
+    https://leetcode.com/problems/design-hashmap/
+*/
+// TC : O(1) ammortized cost
+// SC : O(N) 
 class MyHashMap {
     vector<int> hashMap;
 public:
@@ -18,6 +23,9 @@ public:
     }
 };
 
+// rehash approach
+// TC : O(1) ammortized cost
+// SC : O(N) lesser than earlier -
 class MyHashMap {
     vector<list<pair<int,int>>> hashMap;
     int N; // no of buckets/bucket size

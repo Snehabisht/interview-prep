@@ -1,5 +1,10 @@
+/*
+    https://leetcode.com/problems/group-anagrams/description/
+*/
 class Solution {
 public:
+    // TC : O(N*Mlog(M)) where N is the number of strings and M is the maximum length of a string
+    // SC : O(N*M)
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
         unordered_map<string, vector<string>> anagrams;
         for(auto &str: strs){
@@ -16,6 +21,8 @@ public:
 };
 
 class Solution {
+    // TC : O(M+26) = O(M) where M is the length of the string
+    // SC : O(26) = O(1)
     string getCharCountString(string str){
         vector<int> freq(26, 0);
         for(char &ch : str){
@@ -28,6 +35,8 @@ class Solution {
         return charCountString;
     }
 public:
+    // TC : O(N*(M+26)) = O(N*M) where N is the number of strings and M is the maximum length of a string
+    // SC : O(N*M)
     vector<vector<string>> groupAnagrams(vector<string>& strs) {
         unordered_map<string, vector<string>> anagrams;
         for(auto &str: strs){

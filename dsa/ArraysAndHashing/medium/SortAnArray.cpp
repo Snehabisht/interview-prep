@@ -1,5 +1,12 @@
-// quick sort implementation
+/*
+    https://leetcode.com/problems/sort-an-array/
+*/
 class Solution {
+    /*
+        quick sort approach
+    */
+    
+    // TC : O(N)
     int partition(int l, int h, vector<int>&nums){
         int pivot = nums[l];
         int i = l+1, j = h;
@@ -18,6 +25,7 @@ class Solution {
         return j;
     }
 
+    // TC : O(NlogN) best and avg case, O(N^2) worst case
     void quickSort(int l, int h, vector<int>&nums){
         if(l>=h) return;
         int partitionIndex = partition(l,h,nums);
@@ -26,6 +34,8 @@ class Solution {
     }
 
 public:
+
+    // TC : O(NlogN) best and avg case, O(N^2) worst case
     vector<int> sortArray(vector<int>& nums) {
         quickSort(0, nums.size()-1, nums);
         return nums;

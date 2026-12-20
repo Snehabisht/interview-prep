@@ -1,3 +1,8 @@
+/*
+    https://leetcode.com/problems/design-hashset/
+*/
+// TC : O(1) ammortized cost
+// SC : O(N) 
 class MyHashSet {
     vector<bool> hashSet;
 public:
@@ -18,6 +23,9 @@ public:
     }
 };
 
+// rehash approach
+// TC : O(1) ammortized cost
+// SC : O(N) lesser than earlier
 class MyHashSet {
     vector<list<int>> hashSet;
     int N; // no of buckets/bucket size
@@ -43,7 +51,6 @@ class MyHashSet {
             }
         }
         hashSet = updatedHashSet;
-        N = 2*N;
     }
 
 public:
