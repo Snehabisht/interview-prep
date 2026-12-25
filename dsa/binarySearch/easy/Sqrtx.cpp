@@ -3,6 +3,7 @@
 */
 class Solution {
 public:
+    // TC : O(log(N))
     int mySqrt(int x) {
         int l = 0, h = x;
         int res = 0;

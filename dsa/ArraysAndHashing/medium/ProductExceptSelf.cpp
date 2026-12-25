@@ -1,5 +1,9 @@
+/*
+    https://leetcode.com/problems/product-of-array-except-self
+*/
 class Solution {
 public:
+    // TC : O(N)
     vector<int> productExceptSelf(vector<int>& nums) {
         int n = nums.size();
         vector<int> suffixProduct(n, 1);
@@ -16,6 +20,7 @@ public:
         return prodExceptSelf;
     }
 
+    // TC : O(N)
     vector<int> productExceptSelf(vector<int>& nums) {
         int n = nums.size();
         vector<int> prodExceptSelf(n, 1);

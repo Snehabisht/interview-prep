@@ -3,6 +3,7 @@
 */
 class Solution {
 public:
+    // TC : O(log(N))
     int searchInsert(vector<int>& nums, int target) {
         int l = 0, h = nums.size()-1;
         while(l<=h){

@@ -1,8 +1,13 @@
+/*
+    https://leetcode.com/problems/range-sum-query-2d-immutable
+*/
 class NumMatrix {
     vector<vector<int>> helperMatrix;
     int n;
     int m;
 public:
+    // TC : O(N*M)
+    // SC : O(N*M)
     NumMatrix(vector<vector<int>>& matrix) {
         helperMatrix = matrix;
         n = matrix.size();
@@ -19,6 +24,8 @@ public:
         }
     }
     
+    // TC : O(1)
+    // SC : O(1)
     int sumRegion(int row1, int col1, int row2, int col2) {
         int sum = helperMatrix[row2][col2];
         if(row1 > 0) sum -= helperMatrix[row1-1][col2];

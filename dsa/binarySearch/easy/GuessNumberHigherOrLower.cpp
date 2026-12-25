@@ -12,13 +12,14 @@
 */
 class Solution {
 public:
+    // TC : O(log(N))
     int guessNumber(int n) {
         int l = 1, h = n;
         while(l<=h){
             n = l + (h-l)/2;
-            int guessedValue = guess(n);
-            if(guessedValue == 0) return n;
-            else if(guessedValue == -1){
+            int result = guess(n);
+            if(result == 0) return n;
+            else if(result == -1){
                 h = n-1;
             } else {
                 l = n+1;
