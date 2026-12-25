@@ -2,13 +2,11 @@ package decorator;
 
 import component.IPizza;
 
-public class CheeseDecorator implements IToppingsDecorator, IPizza{
-    private IPizza iPizza;
+public class CheeseDecorator extends ToppingsDecorator{
 
     public CheeseDecorator(IPizza iPizza) {
-        this.iPizza = iPizza;
+        super(iPizza);
     }
-
 
     @Override
     public int cost() {

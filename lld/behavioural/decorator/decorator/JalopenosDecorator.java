@@ -2,12 +2,10 @@ package decorator;
 
 import component.IPizza;
 
-public class JalopenosDecorator implements IToppingsDecorator, IPizza{
-
-    private IPizza iPizza;
+public class JalopenosDecorator extends ToppingsDecorator{
 
     public JalopenosDecorator(IPizza iPizza) {
-        this.iPizza = iPizza;
+        super(iPizza);
     }
 
 
