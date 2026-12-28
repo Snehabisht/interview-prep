@@ -3,6 +3,8 @@
 */
 class Solution {
 public:
+    // TC : O(N+M)
+    // SC : O(1)
     string mergeAlternately(string word1, string word2) {
         int i = 0, j = 0, n = word1.length(), m = word2.length();
         string res;

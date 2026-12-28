@@ -3,6 +3,7 @@
 */
 class Solution {
 
+    // TC : O(N)
     bool isSubstringValidPalindrome(string &s, int i, int j){
         int l = i, r = j;
         while(l<r){
@@ -16,6 +17,8 @@ class Solution {
     }
 
 public:
+    // TC : O(N)
+    // SC : O(1)
     bool validPalindrome(string s) {
         int i = 0, j = s.length()-1;
         while(i<j){

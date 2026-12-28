@@ -1,5 +1,10 @@
+/*
+    https://leetcode.com/problems/subarray-sum-equals-k/
+*/
 class Solution {
 public:
+    // TC : O(N)
+    // SC : O(N)
     int subarraySum(vector<int>& nums, int k) {
         unordered_map<int,int> prefixSumCount;
         prefixSumCount[0] = 1;

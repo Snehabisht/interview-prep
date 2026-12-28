@@ -3,6 +3,8 @@
 */
 class Solution {
 public:
+    // TC : O(N+M)
+    // SC : O(1)
     void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {
         int index = m+n-1;
         int i = m-1, j = n-1;

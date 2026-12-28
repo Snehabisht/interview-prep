@@ -1,5 +1,10 @@
+/*
+    https://leetcode.com/problems/longest-consecutive-sequence
+*/
 class Solution {
 public:
+    // TC : O(N)
+    // SC : O(N)
     int longestConsecutive(vector<int>& nums) {
         unordered_set<int> seen(nums.begin(), nums.end());
         int lcsLen = 0;

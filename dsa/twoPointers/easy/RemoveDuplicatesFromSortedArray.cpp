@@ -3,6 +3,8 @@
 */
 class Solution {
 public:
+    // TC : O(N)
+    // SC : O(1)
     int removeDuplicates(vector<int>& nums) {
         int index = 0;
         for(int i = 0; i<nums.size(); ++i){

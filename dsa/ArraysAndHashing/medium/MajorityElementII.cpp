@@ -1,5 +1,10 @@
+/*
+    https://leetcode.com/problems/majority-element-ii/
+*/
 class Solution {
 public:
+    // TC : O(N)
+    // SC : O(1)
     vector<int> majorityElement(vector<int>& nums) {
         int res1 = INT_MIN, cnt1 = 0, res2 = INT_MIN, cnt2 = 0;
         for(auto &num : nums){
