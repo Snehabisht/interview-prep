@@ -3,6 +3,8 @@
 */
 class Solution {
 public:
+    // TC : O(NlogN) + O(N^2)
+    // SC : O(N) -> distorting input array
     vector<vector<int>> threeSum(vector<int>& nums) {
         sort(nums.begin(), nums.end());
         int start = 0, n = nums.size();

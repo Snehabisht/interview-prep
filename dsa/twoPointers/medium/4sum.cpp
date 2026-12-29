@@ -2,7 +2,9 @@
     https://leetcode.com/problems/4sum/
 */
 class Solution {
-
+    // generic solution
+    // TC : O(N^3)
+    // SC : O(1)
     void kSum(vector<int>&nums, int start, int k, long long target, vector<int>&quad, vector<vector<int>>&res){
         if(k==2){
             int left = start;
@@ -39,6 +41,8 @@ class Solution {
     }
 
 public:
+    // TC : O(N^3)
+    // SC : O(1)
     vector<vector<int>> fourSum(vector<int>& nums, int target) {
         sort(nums.begin(), nums.end());
         int start1 = 0, start2 = 1, n = nums.size();

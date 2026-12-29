@@ -3,6 +3,8 @@
 */
 class Solution {
 public:
+    // TC : O(N)
+    // SC : O(1)
     vector<int> twoSum(vector<int>& numbers, int target) {
         int left = 0, right = numbers.size()-1;
         while(left<right){
