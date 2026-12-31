@@ -87,9 +87,10 @@ public class StringsImpl {
 
         // advance - s.intern(), String.format()
         String s15 = new String("Sneha");
-        String s16 = s11.intern();
+        String s16 = s15.intern();
         System.out.println(s15 == s16); // false
         System.out.println(String.format("Hello %s, your age is %s", s15, "28"));
+        System.out.printf("Hello %s, your age is %s", s15, "28"); // same
 
     }
 }
